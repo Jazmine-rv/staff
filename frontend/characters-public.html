@@ -6,12 +6,71 @@
   <meta name="robots" content="noindex, nofollow" />
   <title>Personajes — Staff Manager</title>
   <link rel="stylesheet" href="./css/styles.css" />
+  <style>
+  /* Fondo general de la página */
+  body.public-page {
+    background: url('./img/fondo.png') no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+  }
+
+  /* Capa oscura para legibilidad */
+  body.public-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+  }
+
+  /* Header en fila: icono + texto */
+  .public-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  /* Icono integrado en el header (no flota) */
+  .public-header::before {
+    content: "";
+    width: 90px;
+    height: 90px;
+    background: url('./img/lateral.png') no-repeat center center;
+    background-size: contain;
+    border-radius: 16px;
+    flex-shrink: 0;
+    opacity: 0.95;
+  }
+
+  /* Contenedor principal */
+  .public-content {
+    position: relative;
+    min-height: 100vh;
+    padding-left: 0;
+  }
+
+  /* Móviles: icono más pequeño, sigue en el flujo */
+  @media (max-width: 900px) {
+    .public-header {
+      gap: 10px;
+      padding: 12px;
+    }
+
+    .public-header::before {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+    }
+  }
+</style>
 </head>
 <body class="public-page">
   <header class="public-header">
     <a href="./index.html" class="back-link">← Volver</a>
     <h1>Personajes</h1>
-    <p class="muted">Disponibilidad actualizada. Libre = se puede elegir. Ocupado = ya tiene dueño.</p>
+    <p class="muted">Disponibilidad actualizada.</p>
   </header>
 
   <main class="public-content">

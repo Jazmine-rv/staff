@@ -433,37 +433,98 @@ body {
 .back-inline:hover { color: var(--text); }
 
 /* ---------- Página pública de personajes ---------- */
-.public-page { max-width: 1000px; margin: 0 auto; padding: 24px 20px 60px; }
-.public-header .back-link { display: inline-block; margin-bottom: 12px; }
-.public-header h1 { margin: 0 0 4px; }
-.public-header p { margin: 0 0 24px; }
-
-.public-filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
-.public-filters input[type="search"] {
-  flex: 1; min-width: 220px; padding: 9px 12px;
-  background: var(--surface-2); border: 1px solid var(--border);
-  border-radius: 8px; color: var(--text); font-size: 0.9rem; outline: none;
+.public-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 20px 60px;
 }
-.public-filters input[type="search"]:focus { border-color: var(--accent); }
+
+.public-header .back-link {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #000000; /* marrón cálido */
+}
+.public-header h1 {
+  margin: 0 0 4px;
+  color: #000000; /* marrón oscuro para contraste */
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+.public-header p {
+  margin: 0 0 24px;
+  color: #b9c2be;
+}
+
+.public-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.public-filters input[type="search"] {
+  flex: 1;
+  min-width: 220px;
+  padding: 9px 12px;
+  background: #fff8e1; /* crema pastel */
+  border: 1px solid #e6c98a;
+  border-radius: 8px;
+  color: #4a3319;
+  font-size: 0.9rem;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(180, 140, 60, 0.15);
+}
+.public-filters input[type="search"]::placeholder {
+  color: #a88a5a;
+}
+.public-filters input[type="search"]:focus {
+  border-color: #d4a017; /* ámbar */
+  box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.25);
+}
 .public-filters select {
-  padding: 9px 12px; background: var(--surface-2);
-  border: 1px solid var(--border); border-radius: 8px;
-  color: var(--text); font-size: 0.9rem; cursor: pointer;
+  padding: 9px 12px;
+  background: #fff8e1;
+  border: 1px solid #e6c98a;
+  border-radius: 8px;
+  color: #4a3319;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(180, 140, 60, 0.15);
+}
+.public-filters select:focus {
+  border-color: #d4a017;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.25);
 }
 
 .public-group {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius); padding: 18px 20px; margin-bottom: 14px;
-  box-shadow: var(--shadow);
+  background: rgba(255, 248, 225, 0.92); /* crema semitransparente */
+  border: 1px solid #e6c98a;
+  border-radius: var(--radius, 12px);
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 14px rgba(150, 110, 40, 0.18);
+  backdrop-filter: blur(2px); /* opcional: suaviza el fondo */
 }
-.public-group h2 { margin: 0 0 12px; font-size: 1.05rem; }
+.public-group h2 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  color: #4a3319;
+}
 
 .public-list {
-  list-style: none; padding: 0; margin: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 8px 18px; font-size: 0.92rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px 18px;
+  font-size: 0.92rem;
+  color: #4a3319;
 }
 .public-list li {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 8px; padding: 6px 0; border-bottom: 1px dashed var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px dashed #d9b97a; /* dorado suave */
 }
