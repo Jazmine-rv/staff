@@ -437,21 +437,23 @@ body {
   max-width: 1000px;
   margin: 0 auto;
   padding: 24px 20px 60px;
+  color: #013D43;
 }
 
 .public-header .back-link {
   display: inline-block;
   margin-bottom: 12px;
-  color: #000000; /* marrón cálido */
+  color: #013D43;
+  font-weight: 600;
 }
 .public-header h1 {
   margin: 0 0 4px;
-  color: #000000; /* marrón oscuro para contraste */
-  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+  color: #013D43;
 }
 .public-header p {
   margin: 0 0 24px;
-  color: #b9c2be;
+  color: #E2DDD8;
+  opacity: 0.85;
 }
 
 .public-filters {
@@ -464,50 +466,48 @@ body {
   flex: 1;
   min-width: 220px;
   padding: 9px 12px;
-  background: #fff8e1; /* crema pastel */
-  border: 1px solid #e6c98a;
+  background: #E2DDD8;
+  border: 1px solid #55A4A5;
   border-radius: 8px;
-  color: #4a3319;
+  color: #013D43;
   font-size: 0.9rem;
   outline: none;
-  box-shadow: 0 2px 6px rgba(180, 140, 60, 0.15);
 }
 .public-filters input[type="search"]::placeholder {
-  color: #a88a5a;
+  color: #013D43;
+  opacity: 0.55;
 }
 .public-filters input[type="search"]:focus {
-  border-color: #d4a017; /* ámbar */
-  box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.25);
+  border-color: #013D43;
+  box-shadow: 0 0 0 3px rgba(85, 164, 165, 0.35);
 }
 .public-filters select {
   padding: 9px 12px;
-  background: #fff8e1;
-  border: 1px solid #e6c98a;
+  background: #E2DDD8;
+  border: 1px solid #55A4A5;
   border-radius: 8px;
-  color: #4a3319;
+  color: #013D43;
   font-size: 0.9rem;
   cursor: pointer;
-  box-shadow: 0 2px 6px rgba(180, 140, 60, 0.15);
 }
 .public-filters select:focus {
-  border-color: #d4a017;
+  border-color: #013D43;
   outline: none;
-  box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.25);
+  box-shadow: 0 0 0 3px rgba(85, 164, 165, 0.35);
 }
 
 .public-group {
-  background: rgba(255, 248, 225, 0.92); /* crema semitransparente */
-  border: 1px solid #e6c98a;
+  background: #E2DDD8;
+  border: 1px solid #55A4A5;
   border-radius: var(--radius, 12px);
   padding: 18px 20px;
   margin-bottom: 14px;
-  box-shadow: 0 4px 14px rgba(150, 110, 40, 0.18);
-  backdrop-filter: blur(2px); /* opcional: suaviza el fondo */
+  box-shadow: 0 4px 14px rgba(1, 61, 67, 0.15);
 }
 .public-group h2 {
   margin: 0 0 12px;
   font-size: 1.05rem;
-  color: #4a3319;
+  color: #013D43;
 }
 
 .public-list {
@@ -518,7 +518,7 @@ body {
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 8px 18px;
   font-size: 0.92rem;
-  color: #4a3319;
+  color: #013D43;
 }
 .public-list li {
   display: flex;
@@ -526,5 +526,5 @@ body {
   justify-content: space-between;
   gap: 8px;
   padding: 6px 0;
-  border-bottom: 1px dashed #d9b97a; /* dorado suave */
+  border-bottom: 1px dashed #55A4A5;
 }
